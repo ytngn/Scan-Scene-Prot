@@ -1,0 +1,61 @@
+# ===== Unity が自動生成するフォルダ =====
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# クラッシュ時の復元用シーン
+/[Aa]ssets/_Recovery/
+/[Aa]ssets/_Recovery.meta
+
+# アセットストア用ツール
+/[Aa]ssets/AssetStoreTools*
+
+# Gradle キャッシュ（Android ビルド時）
+.gradle/
+
+# ===== IDE / エディタ =====
+.vs/
+.vscode/
+.idea/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# デバッグシンボル
+*.pdb.meta
+*.mdb.meta
+
+# ===== ビルド成果物 =====
+*.apk
+*.aab
+*.unitypackage
+*.app
+crashlytics-buildid.txt
+sysinfo.txt
+
+# 自動生成されるストリーミングアセット
+/[Aa]ssets/[Ss]treamingAssets/aa.meta
+/[Aa]ssets/[Ss]treamingAssets/aa/*
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+Desktop.ini
